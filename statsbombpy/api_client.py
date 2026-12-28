@@ -10,7 +10,7 @@ from statsbombpy.config import (API_VERSION_KEYS, CACHED_CALLS_SECS, HOSTNAME,
 
 HEADERS = {"User-Agent": f"statsbombpy/{_VERSION}"}
 
-install_cache(mkdtemp(), backend="sqlite", expire_after=CACHED_CALLS_SECS)
+# install_cache(mkdtemp(), backend="sqlite", expire_after=CACHED_CALLS_SECS)
 
 # session-lifetime cache; None until the first successful fetch
 _ENDPOINT_VERSIONS = None
